@@ -2,5 +2,5 @@
 name = "csv"
 version = "0.1.0"
 description = "CSV parser and writer for Velocodex (RFC 4180-friendly, pure Velo)."
-type = "lib"
+type = "library"
 src = "src"
